@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.wheels/
+
+# Virtual envs
+.venv/
+venv/
+
+# Datasets & checkpoints (reproducible via train)
+**/data/
+**/checkpoints/
+*.pt
+*.pth
+*.onnx
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# uv / local
+*.log
+.cache/
